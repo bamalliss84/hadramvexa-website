@@ -40,3 +40,16 @@ test('quote form validates required fields', async ({ page }) => {
   const valid = await page.locator('#quote-form').evaluate((form: HTMLFormElement) => form.checkValidity());
   expect(valid).toBe(false);
 });
+
+test('capture review screenshots in both layouts and themes', async ({ page }) => {
+  for (const size of [{ width: 390, height: 844 }, { width: 1440, height: 900 }]) {
+    await page.setViewportSize(size);
+    await page.goto('/');
+    await page.screenshot({ path: 'test-results/visual-' + size.width + '-ar-dark.png', fullPage: true });
+    await page.locator('#toggle-language').click();
+    await page.locator('#toggle-theme').click();
+    await page.screenshot({ path: 'test-results/visual-' + size.width + '-en-light.png', fullPage: true });
+    await page.context().clearCookies();
+    await page.evaluate(() => localStorage.clear());
+  }
+});
