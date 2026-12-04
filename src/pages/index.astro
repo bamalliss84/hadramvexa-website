@@ -1,0 +1,130 @@
+---
+const title = 'HadramVexa | حضرم فيكسا لتقنية المعلومات';
+const description = 'حضرم فيكسا: تطوير أنظمة Odoo وتطبيقات الجوال والمواقع والمنصات الرقمية، بتجربة استخدام احترافية.';
+---
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content={description} />
+  <meta name="theme-color" content="#051525" />
+  <title>{title}</title>
+  <link rel="stylesheet" href="/site.css" />
+  <link rel="icon" href="/assets/icon-48.png" />
+</head>
+<body>
+  <a class="skip" href="#main" data-ar="تجاوز إلى المحتوى" data-en="Skip to content">تجاوز إلى المحتوى</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="HadramVexa home">
+        <img class="brand-icon" src="/assets/icon-48.png" alt="" width="48" height="48" />
+        <span style="display:flex;flex-direction:column;line-height:1.3"><span>HADRAM<span class="accent">VEXA</span></span><span lang="en" dir="ltr" style="font-size:clamp(7px,.65vw,10px);font-weight:500;letter-spacing:0;white-space:normal;max-width:210px"><b class="accent">V</b>ision · <b class="accent">E</b>xcellence · <b class="accent">X</b>pertise · <b class="accent">A</b>dvancement</span></span>
+      </a>
+      <nav id="primary-nav" aria-label="Main navigation">
+        <a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+        <a href="#products" data-ar="منتجاتنا" data-en="Products">منتجاتنا</a>
+        <a href="#services" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
+        <a href="#about" data-ar="من نحن" data-en="About">من نحن</a>
+        <a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+      </nav>
+      <div class="header-actions">
+        <button id="toggle-language" type="button" aria-label="Switch to English" class="icon-button">EN</button>
+        <button id="toggle-theme" type="button" aria-label="تبديل الوضع اللوني" class="icon-button" title="Theme">☀</button>
+        <button id="toggle-menu" type="button" class="icon-button menu-button" aria-expanded="false" aria-controls="primary-nav" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span><span data-ar="من حضرموت إلى العالم الرقمي" data-en="From Hadramout to the Digital World">من حضرموت إلى العالم الرقمي</span></p>
+          <h1 id="hero-title"><span data-ar="نبني حلولًا تقنية" data-en="We build technology">نبني حلولًا تقنية</span><br /> <span class="accent" data-ar="تصنع الفرق." data-en="that makes a difference.">تصنع الفرق.</span></h1>
+          <p class="lead" data-ar="نطور أنظمة الأعمال وتطبيقات الجوال والمنصات الرقمية، لنحوّل أفكارك إلى تجارب سهلة ومنتجات قابلة للنمو." data-en="We create business systems, mobile apps and digital platforms—turning ideas into simple experiences and scalable products.">نطور أنظمة الأعمال وتطبيقات الجوال والمنصات الرقمية، لنحوّل أفكارك إلى تجارب سهلة ومنتجات قابلة للنمو.</p>
+          <div class="hero-actions">
+            <a href="#products" class="button primary" data-ar="استكشف تطبيق آجِل" data-en="Explore Ajil">استكشف تطبيق آجِل</a>
+            <a href="#contact" class="button secondary" data-ar="ناقش مشروعك" data-en="Discuss your project">ناقش مشروعك</a>
+          </div>
+          <div class="hero-points"><span data-ar="حلول مخصصة" data-en="Tailored solutions">حلول مخصصة</span><span data-ar="تجربة استخدام واضحة" data-en="Intuitive UX">تجربة استخدام واضحة</span><span data-ar="قابلة للتوسع" data-en="Built to scale">قابلة للتوسع</span></div>
+        </div>
+        <div class="ledger-preview">
+          <div class="ledger-top">
+            <span class="ledger-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 3v18m3-12h5m-5 4h5m-5 4h3"/></svg></span>
+            <div><strong><span data-ar="آجِل" data-en="Ajil">آجِل</span></strong><span class="ledger-subtitle" data-ar="دفتر البقالة" data-en="Grocery ledger">دفتر البقالة</span></div>
+            <span class="ledger-caption" data-ar="معاينة توضيحية" data-en="Illustrative preview">معاينة توضيحية</span>
+          </div>
+          <div class="ledger-balance">
+            <span data-ar="الرصيد على الزبون" data-en="Customer balance">الرصيد على الزبون</span>
+            <bdi class="ledger-value">8,500 <small><span data-ar="ر.ي" data-en="YER">ر.ي</span></small></bdi>
+          </div>
+          <ul class="ledger-entries">
+            <li><span data-ar="بيع آجل" data-en="Credit sale">بيع آجل</span> <bdi>+10,000</bdi></li>
+            <li><span data-ar="سداد" data-en="Payment">سداد</span> <bdi>−1,500</bdi></li>
+          </ul>
+          <div class="ledger-note"><span aria-hidden="true">●</span> <span data-ar="التسجيل متاح بدون إنترنت" data-en="Record entries offline">التسجيل متاح بدون إنترنت</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section product-section" id="products" aria-labelledby="product-title">
+      <div class="container">
+        <p class="eyebrow" data-ar="منتجات حضرم فيكسا" data-en="HadramVexa products">منتجات حضرم فيكسا</p>
+        <div class="product-overview">
+          <div>
+            <h2 id="product-title" data-ar="آجِل: دفتر البيع الآجل الذكي للبقالات" data-en="Ajil: Smart credit ledger for grocery stores">آجِل: دفتر البيع الآجل الذكي للبقالات</h2>
+            <p class="product-lead" data-ar="تابع ديون زبائنك وسجّل البيع والسداد من جوالك، بدل الدفتر الورقي." data-en="Track customer balances, credit sales and payments on your phone instead of in a paper notebook.">تابع ديون زبائنك وسجّل البيع والسداد من جوالك، بدل الدفتر الورقي.</p>
+          </div>
+          <aside class="trial-note" aria-label="Ajil trial">
+            <strong data-ar="جرّبه مجانًا 30 يومًا" data-en="Try it free for 30 days">جرّبه مجانًا 30 يومًا</strong>
+            <span data-ar="بدون تسجيل وبدون إنترنت." data-en="No sign-up or internet required.">بدون تسجيل وبدون إنترنت.</span>
+          </aside>
+        </div>
+        <div class="product-features">
+            <div class="product-feature"><h3 data-ar="سجّل حتى بدون إنترنت" data-en="Record sales offline">سجّل حتى بدون إنترنت</h3><p data-ar="سجّل البيع والسداد في أي وقت. يتزامن تلقائيًا عند عودة الاتصال في الباقات التي تدعم المزامنة." data-en="Record sales and payments anytime. On plans with sync, records sync when you reconnect.">سجّل البيع والسداد في أي وقت. يتزامن تلقائيًا عند عودة الاتصال في الباقات التي تدعم المزامنة.</p></div>
+            <div class="product-feature"><h3 data-ar="حساب واضح لكل زبون" data-en="See each customer’s balance">حساب واضح لكل زبون</h3><p data-ar="تابع الرصيد بأكثر من عملة، وشارك كشف الحساب برابط يقدر الزبون يفتحه بنفسه." data-en="Track balances in multiple currencies and share a statement link that customers can open.">تابع الرصيد بأكثر من عملة، وشارك كشف الحساب برابط يقدر الزبون يفتحه بنفسه.</p></div>
+            <div class="product-feature"><h3 data-ar="ذكّر بالسداد عبر واتساب" data-en="Send WhatsApp reminders">ذكّر بالسداد عبر واتساب</h3><p data-ar="رسالة جاهزة ترسلها بنفسك من جوالك بضغطة." data-en="Send a ready-made reminder from your own phone in one tap.">رسالة جاهزة ترسلها بنفسك من جوالك بضغطة.</p></div>
+        </div>
+        <details class="product-details">
+          <summary data-ar="باقي مزايا آجِل" data-en="More Ajil features">باقي مزايا آجِل</summary>
+          <div class="product-detail-grid">
+            <div class="product-detail"><h3 data-ar="التقارير" data-en="Reporting">التقارير</h3><p data-ar="تقارير يومية وشهرية وسنوية، مع تصدير PDF أو Excel." data-en="Daily, monthly and annual reports, with PDF or Excel exports.">تقارير يومية وشهرية وسنوية، مع تصدير PDF أو Excel.</p></div>
+            <div class="product-detail"><h3 data-ar="الفروع والموظفون" data-en="Branches and staff">الفروع والموظفون</h3><p data-ar="أكثر من فرع وموظف، مع صلاحيات محددة لكل موظف." data-en="Manage multiple branches and staff with individual permissions.">أكثر من فرع وموظف، مع صلاحيات محددة لكل موظف.</p></div>
+            <div class="product-detail"><h3 data-ar="السجل المالي والأمان" data-en="Ledger integrity and security">السجل المالي والأمان</h3><p data-ar="البيانات مشفّرة على الجوال. القيود المالية لا تُحذف ولا تُعدّل، والتصحيح بقيد عكسي واضح." data-en="Data is encrypted on the phone. Ledger entries cannot be deleted or edited; corrections use a clear reverse entry.">البيانات مشفّرة على الجوال. القيود المالية لا تُحذف ولا تُعدّل، والتصحيح بقيد عكسي واضح.</p></div>
+            <div class="product-detail"><h3 data-ar="النسخ الاحتياطي وحماية الأجهزة" data-en="Backups and device protection">النسخ الاحتياطي وحماية الأجهزة</h3><p data-ar="استرجع بياناتك على جوال جديد. وإذا انسرق جوال، تقدر توقف وصوله وتراجع ما رُفع منه عبر إدارة الأجهزة المتصلة." data-en="Restore your data on a new phone. For connected devices, revoke a stolen phone’s access and review its uploads.">استرجع بياناتك على جوال جديد. وإذا انسرق جوال، تقدر توقف وصوله وتراجع ما رُفع منه عبر إدارة الأجهزة المتصلة.</p></div>
+            <div class="product-detail"><h3 data-ar="باقات تناسب حجم بقالتك" data-en="Plans for different shop sizes">باقات تناسب حجم بقالتك</h3><p data-ar="من «آجِل جوال» لجهاز واحد بدون إنترنت، إلى الباقات السحابية للبقالات الكبيرة." data-en="From single-device Ajil Mobile for offline use to cloud plans for larger shops.">من «آجِل جوال» لجهاز واحد بدون إنترنت، إلى الباقات السحابية للبقالات الكبيرة.</p></div>
+          </div>
+        </details>
+      </div>
+    </section>
+    <div class="container">
+      <div class="benefits"><span data-ar="✦ حلول أعمال متكاملة" data-en="✦ Integrated business solutions">✦ حلول أعمال متكاملة</span><span data-ar="✦ تطوير حسب احتياجك" data-en="✦ Custom development">✦ تطوير حسب احتياجك</span><span data-ar="✦ تصميم يركز على المستخدم" data-en="✦ Human-centered design">✦ تصميم يركز على المستخدم</span></div>
+    </div>
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <p class="eyebrow">01 / SERVICES</p><h2 id="services-title" data-ar="خدماتنا التقنية" data-en="Our services">خدماتنا التقنية</h2><p class="section-intro" data-ar="من الفكرة إلى الإطلاق، نصمم الحل المناسب لاحتياج أعمالك." data-en="From idea to launch, tailored solutions for your business.">من الفكرة إلى الإطلاق، نصمم الحل المناسب لاحتياج أعمالك.</p>
+        <div class="card-grid">
+          <article class="service-card"><div class="card-top"><span class="card-icon">▦</span><span>01</span></div><h3 data-ar="أنظمة Odoo" data-en="Odoo ERP">أنظمة Odoo</h3><p data-ar="تخصيص الأنظمة الإدارية والمحاسبية وتبسيط سير العمل." data-en="Customized ERP, accounting processes and efficient workflows.">تخصيص الأنظمة الإدارية والمحاسبية وتبسيط سير العمل.</p><a href="#contact" data-ar="ناقش مشروعك ←" data-en="Discuss your project →">ناقش مشروعك ←</a></article>
+          <article class="service-card"><div class="card-top"><span class="card-icon">▣</span><span>02</span></div><h3 data-ar="تطبيقات الجوال" data-en="Mobile apps">تطبيقات الجوال</h3><p data-ar="تطبيقات Android وiOS متعددة المنصات باستخدام Flutter." data-en="Cross-platform Android and iOS apps built with Flutter.">تطبيقات Android وiOS متعددة المنصات باستخدام Flutter.</p><a href="#contact" data-ar="ناقش مشروعك ←" data-en="Discuss your project →">ناقش مشروعك ←</a></article>
+          <article class="service-card"><div class="card-top"><span class="card-icon">◎</span><span>03</span></div><h3 data-ar="المواقع والمنصات" data-en="Web platforms">المواقع والمنصات</h3><p data-ar="مواقع سريعة وتجارب ويب متجاوبة ومهيأة للنمو." data-en="Fast, responsive web experiences built for growth.">مواقع سريعة وتجارب ويب متجاوبة ومهيأة للنمو.</p><a href="#contact" data-ar="ناقش مشروعك ←" data-en="Discuss your project →">ناقش مشروعك ←</a></article>
+          <article class="service-card"><div class="card-top"><span class="card-icon">⌘</span><span>04</span></div><h3 data-ar="التكامل وواجهات API" data-en="APIs & integration">التكامل وواجهات API</h3><p data-ar="ربط الأنظمة وأتمتة الإجراءات وتبادل البيانات بأمان." data-en="Connecting systems and automating processes securely.">ربط الأنظمة وأتمتة الإجراءات وتبادل البيانات بأمان.</p><a href="#contact" data-ar="ناقش مشروعك ←" data-en="Discuss your project →">ناقش مشروعك ←</a></article>
+          <article class="service-card"><div class="card-top"><span class="card-icon">◈</span><span>05</span></div><h3 data-ar="تصميم UI/UX" data-en="UI/UX design">تصميم UI/UX</h3><p data-ar="واجهات مريحة وواضحة باللغة العربية والإنجليزية." data-en="Thoughtful bilingual interfaces and clear user experiences.">واجهات مريحة وواضحة باللغة العربية والإنجليزية.</p><a href="#contact" data-ar="ناقش مشروعك ←" data-en="Discuss your project →">ناقش مشروعك ←</a></article>
+          <article class="service-card"><div class="card-top"><span class="card-icon">⚙</span><span>06</span></div><h3 data-ar="الدعم والتطوير" data-en="Support & development">الدعم والتطوير</h3><p data-ar="صيانة وتحسين الأنظمة الحالية وتطوير خصائصها." data-en="Maintain, improve and expand your existing systems.">صيانة وتحسين الأنظمة الحالية وتطوير خصائصها.</p><a href="#contact" data-ar="ناقش مشروعك ←" data-en="Discuss your project →">ناقش مشروعك ←</a></article>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about-layout"><div><p class="eyebrow">02 / ABOUT</p><h2 id="about-title" data-ar="تقنية تنطلق من حضرموت" data-en="Technology rooted in Hadramout">تقنية تنطلق من حضرموت</h2><p class="lead" data-ar="حضرم فيكسا مبادرة تقنية لبناء برامج عملية وتجارب رقمية مريحة، تجمع بين فهم احتياجات الأعمال والتطوير التقني الحديث." data-en="HadramVexa is a technology initiative building practical software and seamless digital experiences, combining business understanding with modern engineering.">حضرم فيكسا مبادرة تقنية لبناء برامج عملية وتجارب رقمية مريحة، تجمع بين فهم احتياجات الأعمال والتطوير التقني الحديث.</p></div><div class="about-panel"><span class="eyebrow">HADRAMVEXA</span><strong data-ar="من الفكرة إلى منتج رقمي قابل للنمو" data-en="From an idea to a scalable digital product">من الفكرة إلى منتج رقمي قابل للنمو</strong><div class="about-rule"></div><small data-ar="نفهم · نصمم · نطوّر" data-en="Discover · Design · Build">نفهم · نصمم · نطوّر</small></div></div>
+    </section>
+    <section class="section section-soft" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-layout"><div><p class="eyebrow">03 / CONTACT</p><h2 id="contact-title" data-ar="خلّنا نتكلم عن مشروعك" data-en="Let's talk about your project">خلّنا نتكلم عن مشروعك</h2><p class="lead" data-ar="اكتب لنا فكرتك وسنساعدك في تحديد الحل المناسب. حاليًا النموذج ينسخ الطلب فقط ولا يرسله إلى خادم." data-en="Tell us about your idea. This preview currently copies your request; it does not send data to a server.">اكتب لنا فكرتك وسنساعدك في تحديد الحل المناسب. حاليًا النموذج ينسخ الطلب فقط ولا يرسله إلى خادم.</p></div>
+        <form id="quote-form" class="form-card"><label><span data-ar="الاسم" data-en="Name">الاسم</span><input name="name" autocomplete="name" required /></label><label><span data-ar="البريد الإلكتروني" data-en="Email address">البريد الإلكتروني</span><input name="email" type="email" autocomplete="email" required /></label><label><span data-ar="الخدمة المطلوبة" data-en="Service">الخدمة المطلوبة</span><select name="service"><option value="odoo" data-ar="أنظمة Odoo" data-en="Odoo ERP">أنظمة Odoo</option><option value="mobile" data-ar="تطبيقات الجوال" data-en="Mobile apps">تطبيقات الجوال</option><option value="web" data-ar="المواقع والمنصات" data-en="Web platforms">المواقع والمنصات</option><option value="other" data-ar="خدمة أخرى" data-en="Other service">خدمة أخرى</option></select></label><label><span data-ar="تفاصيل المشروع" data-en="Project details">تفاصيل المشروع</span><textarea name="details" required minlength="10"></textarea></label><button type="submit" class="button primary" data-ar="نسخ طلب عرض السعر" data-en="Copy quote request">نسخ طلب عرض السعر</button><p id="form-status" role="status" aria-live="polite"></p></form>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><div><strong>HADRAM<span class="accent">VEXA</span></strong><p data-ar="من حضرموت إلى العالم الرقمي" data-en="From Hadramout to the Digital World">من حضرموت إلى العالم الرقمي</p></div><div class="footer-links"><button type="button" data-modal="privacy" data-ar="الخصوصية" data-en="Privacy">الخصوصية</button><button type="button" data-modal="deletion" data-ar="حذف حساب التطبيق" data-en="Account deletion">حذف حساب التطبيق</button></div><small>© 2026 HadramVexa</small></div></footer>
+  <button id="back-to-top" class="back-to-top" aria-label="العودة إلى الأعلى" type="button">↑</button>
+  <dialog id="info-dialog"><p id="dialog-content"></p><button class="button secondary" type="button" id="close-dialog" data-ar="إغلاق" data-en="Close">إغلاق</button></dialog>
+  <script is:inline src="/site.js"></script>
+</body>
+</html>
